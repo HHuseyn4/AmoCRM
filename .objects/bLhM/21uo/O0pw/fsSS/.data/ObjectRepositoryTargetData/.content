@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="R3FcgS-DOU65jyUyohcOzw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="a19c544d-4655-449e-b89c-467f505b68e0" CvElementArea="748, 381, 442, 44" CvType="InputBox" DesignTimeRectangle="750, 382, 438, 42" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='EmailAddress' tag='INPUT' /&gt;" Guid="9ddb40da-d385-48d6-9141-adde256418e4" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a19c544d-4655-449e-b89c-467f505b68e0" CvTextArea="749, 354, 48, 16" CvTextArgument="Email" CvType="Text" DesignTimeRectangle="750, 350, 47, 25" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Email' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Email' /&gt;" Guid="4b4d7fff-bd86-4f70-9587-822f01a2240e" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b109836fcd26d261ca7373137e0c89ab.png" xmlns="">0042Md0-Hg0yL2raq6j4bEg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

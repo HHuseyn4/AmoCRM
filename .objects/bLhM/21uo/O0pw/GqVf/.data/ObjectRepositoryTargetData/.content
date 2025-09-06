@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BZ44oS9-EE-Faf0d6v0cgg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="7750c225-ae89-47d1-9f9e-12e4d44823e7" CvElementArea="488, 858, 19, 19" CvType="CheckBox" DesignTimeRectangle="491, 860, 16, 16" ElementType="CheckBox" FullSelectorArgument="&lt;webctrl tag='INPUT' type='checkbox' /&gt;" Guid="31c89b43-7032-4584-87db-49ec042e9b7a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7750c225-ae89-47d1-9f9e-12e4d44823e7" CvElementArea="488, 858, 19, 19" CvTextArea="509, 861, 175, 16" CvTextArgument="Add to promotional list" CvType="CheckBox" DesignTimeRectangle="491, 855, 263, 28" ElementType="CheckBox" FullSelectorArgument="&lt;webctrl class='form-group' idx='7' tag='DIV' /&gt;" Guid="0d04619e-08dd-461b-a693-6be0875eeb70" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="75cad2e4f8fe363535890bc8a9e4ba78.png" xmlns="">0mUt508FjkkKw56J-Es6wCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

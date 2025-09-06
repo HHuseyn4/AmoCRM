@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Customer Service",
+  "Type": "App",
+  "Id": "bLhM5BaN_EeTRyp9TZBtYQ",
+  "Reference": "g7ki47SwX0mb_5ZCWTDZLg/bLhM5BaN_EeTRyp9TZBtYQ",
+  "Created": "2025-08-30T15:53:46.7772776Z",
+  "Updated": "2025-08-30T15:53:46.7772776Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

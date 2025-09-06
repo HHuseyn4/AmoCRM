@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Uh2VS-nhs0Sg28T4pLwKlQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="ee9cbc27-707a-4bc4-b9c6-a2d286b0219f" CvElementArea="749, 473, 440, 45" CvType="InputBox" DesignTimeRectangle="750, 474, 438, 43" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='FirstName' tag='INPUT' /&gt;" Guid="bbbdb02a-5ca6-44c1-930e-b419983364f8" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ee9cbc27-707a-4bc4-b9c6-a2d286b0219f" CvTextArea="749, 446, 91, 16" CvTextArgument="First Name" CvType="Text" DesignTimeRectangle="750, 443, 91, 25" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='First Name' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='First Name' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='First Name' /&gt;" Guid="8524c1d4-3de0-42e7-af2a-6165eeac30f4" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="543ed006363d0c1fa43f03419025a7d6.png" xmlns="">0pfVWEByhFUmiszRbHMAsnQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

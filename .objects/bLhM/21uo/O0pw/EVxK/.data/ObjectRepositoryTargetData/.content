@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u_91ga0QlE68_113uZ0WCg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="e9e83e87-c7e8-43c3-be17-10cd4a7336ef" CvElementArea="839, 901, 91, 45" CvTextArea="855, 914, 58, 17" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="842, 902, 86, 42" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="15d2bf73-30f5-4e8d-9e37-98eaade92a85" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e9e83e87-c7e8-43c3-be17-10cd4a7336ef" CvElementArea="748, 901, 91, 45" CvTextArea="765, 914, 55, 17" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="750, 902, 87, 42" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='loginform' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='loginform' tag='A' type='' class='btn btn-default' aaname='Cancel' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Cancel' /&gt;" Guid="e1924dfd-1bb9-4b59-960c-5292901dc5f9" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c4c0d4d7e79f78879f79642d2f780a7b.png" xmlns="">0A--JkAWmqUuRBDS8u26m2A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

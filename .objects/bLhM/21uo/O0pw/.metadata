@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Customer Service",
+  "Type": "Screen",
+  "Id": "O0pw1Su5dU-AJDaj6FqCRA",
+  "Reference": "g7ki47SwX0mb_5ZCWTDZLg/O0pw1Su5dU-AJDaj6FqCRA",
+  "ParentRef": "g7ki47SwX0mb_5ZCWTDZLg/21uo05QIWEStriA4RFdEZw",
+  "Created": "2025-08-30T15:53:46.8066554Z",
+  "Updated": "2025-08-30T15:53:46.8066554Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

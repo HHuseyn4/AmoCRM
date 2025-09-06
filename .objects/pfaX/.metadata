@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Customers",
+  "Type": "App",
+  "Id": "pfaXwtOsL02WHLgEpG8KIQ",
+  "Reference": "g7ki47SwX0mb_5ZCWTDZLg/pfaXwtOsL02WHLgEpG8KIQ",
+  "Created": "2025-08-30T16:06:00.5886099Z",
+  "Updated": "2025-08-30T16:06:00.5886099Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="O6pAtM33wk-vfF8YuzGJyQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/customers.html" CVScreenId="af293bef-d7c0-41a8-902a-ff6552604fd8" CvElementArea="273, 345, 152, 41" CvTextArea="290, 356, 119, 17" CvTextArgument="New Customer" CvType="Button" DesignTimeRectangle="275, 347, 148, 37" ElementType="Text" FullSelectorArgument="&lt;webctrl id='new-customer' tag='A' /&gt;" Guid="e7c53658-c7aa-40f0-95e8-37bb344a6829" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Customers' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="06facea36af1e424a988c437107969a0.png" xmlns="">0_z0xcckwP0WlqkLSR-onpA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

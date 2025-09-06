@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome lookup data table uipath - Google Search",
+  "Type": "App",
+  "Id": "4Bxj5djDb0yFqrWmN4L-xw",
+  "Reference": "g7ki47SwX0mb_5ZCWTDZLg/4Bxj5djDb0yFqrWmN4L-xw",
+  "Created": "2025-08-30T15:41:00.0553851Z",
+  "Updated": "2025-08-30T15:41:00.0553851Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7N07O3JFHkuoazAzVgQ2fQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="14a8cb24-fa43-4f72-908e-b775817d3eba" CvElementArea="749, 566, 440, 45" CvType="InputBox" DesignTimeRectangle="750, 567, 438, 42" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='LastName' tag='INPUT' /&gt;" Guid="29e2a195-c556-4e80-a40e-0a310f7e0efb" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="14a8cb24-fa43-4f72-908e-b775817d3eba" CvTextArea="749, 539, 89, 16" CvTextArgument="Last Name" CvType="Text" DesignTimeRectangle="750, 535, 89, 25" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Last Name' tag='LABEL' /&gt;" Guid="d8a09575-e016-4cf7-a6e5-5a56050b02a6" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="dd1fdd5e0b90a19d7d75e88b52419106.png" xmlns="">0lRTeQpbYYEaCEeJhVRiTtg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

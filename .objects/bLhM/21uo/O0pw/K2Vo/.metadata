@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "K2Vow5YtzEqQcE54GYlE3A",
+  "Reference": "g7ki47SwX0mb_5ZCWTDZLg/K2Vow5YtzEqQcE54GYlE3A",
+  "ParentRef": "g7ki47SwX0mb_5ZCWTDZLg/O0pw1Su5dU-AJDaj6FqCRA",
+  "Created": "2025-08-30T16:24:12.915155Z",
+  "Updated": "2025-08-30T16:24:12.915155Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

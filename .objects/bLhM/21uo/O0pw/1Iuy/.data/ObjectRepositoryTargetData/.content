@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EDYMxqwvCUGi8FmavAvtbw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/login.html" CVScreenId="b4b4fd3b-6b5c-4324-b2f7-2628e9bc0e33" CvElementArea="747, 571, 92, 45" CvTextArea="764, 584, 58, 17" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="750, 573, 87, 42" ElementType="Button" FullSelectorArgument="&lt;webctrl id='submit-id' tag='BUTTON' /&gt;" Guid="2a67a76c-9c82-49fc-a3bd-507d9e049562" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Customer Service - Login' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ef9060362a6c3fb1b5dbc99661e73e2a.png" xmlns="">07lT-VtwEsEqW0UF-6YgYPA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

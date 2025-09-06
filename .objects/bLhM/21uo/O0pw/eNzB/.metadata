@@ -1,0 +1,14 @@
+﻿{
+  "Name": "New Customer",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "eNzBBdg_rkuMpnsb5q9R_w",
+  "Reference": "g7ki47SwX0mb_5ZCWTDZLg/eNzBBdg_rkuMpnsb5q9R_w",
+  "ParentRef": "g7ki47SwX0mb_5ZCWTDZLg/O0pw1Su5dU-AJDaj6FqCRA",
+  "Created": "2025-08-30T16:16:50.0969765Z",
+  "Updated": "2025-08-30T16:16:50.0969765Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

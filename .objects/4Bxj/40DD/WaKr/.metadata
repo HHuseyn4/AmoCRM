@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome lookup data table uipath - Google Sear",
+  "Type": "Screen",
+  "Id": "WaKr81n150aJYIthLl6QkQ",
+  "Reference": "g7ki47SwX0mb_5ZCWTDZLg/WaKr81n150aJYIthLl6QkQ",
+  "ParentRef": "g7ki47SwX0mb_5ZCWTDZLg/40DDw-LHu0-5bdjxBay3qg",
+  "Created": "2025-08-30T15:41:00.1504845Z",
+  "Updated": "2025-08-30T15:41:00.1504845Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
